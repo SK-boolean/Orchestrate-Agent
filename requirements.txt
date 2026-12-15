@@ -1,0 +1,2 @@
+# Core runtime uses only the Python standard library.
+# Optional developer checks: pytest>=8.0
